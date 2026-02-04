@@ -52,13 +52,13 @@ Used for automation and application integration.
 > [!IMPORTANT]
 > **Credentials**: Programmatic access typically requires an **Access Key ID** (username equivalent) and a **Secret Access Key** (password equivalent). These should never be shared or committed to code repositories.
 
-{{< tabs items='["AWS CLI", "AWS SDK"]' >}}
-  {{< tab >}}
+{{< tabs >}}
+  {{< tab name="AWS CLI" >}}
   **AWS Command Line Interface (CLI)**
   
   A unified tool to manage your AWS services. With just one tool to download and configure, you can control multiple AWS services from the command line and automate them through scripts.
   {{< /tab >}}
-  {{< tab >}}
+  {{< tab name="AWS SDK" >}}
   **AWS Software Development Kits (SDKs)**
   
   Simplify using AWS services in your applications with an API tailored to your programming language (e.g., Python, Java, JavaScript). This allows you to integrate AWS resources directly into your application code.
