@@ -6,7 +6,7 @@ theme = "hextra"
 canonifyURLs = true
 
 [params]
-  description = "Notes for ACI Course"
+  description = "Notes for AWS Cloud Institute Course"
   
   [params.theme]
     default = "light"
@@ -27,6 +27,8 @@ canonifyURLs = true
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+  [markup.highlight]
+    noClasses = false
 
 [menu]
   [[menu.main]]
@@ -38,3 +40,10 @@ canonifyURLs = true
     name = "GitHub"
     url = "https://github.com/mandloideep/aci"
     weight = 2
+
+# Cascade type=docs to all content under /notes/
+[[cascade]]
+  [cascade.fields]
+    type = "docs"
+  [cascade._target]
+    path = "/notes/**"
