@@ -1,0 +1,40 @@
+baseURL = "https://mandloideep.github.io/aci/"
+languageCode = "en-us"
+title = "ACI Notes"
+theme = "hextra"
+
+canonifyURLs = true
+
+[params]
+  description = "Notes for ACI Course"
+  
+  [params.theme]
+    default = "light"
+    displayToggle = true
+
+  [params.navbar]
+    displayTitle = true
+    displayLogo = false
+
+  [params.footer]
+    displayPoweredBy = false
+
+  [params.search]
+    enable = true
+    type = "flexsearch"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menu]
+  [[menu.main]]
+    name = "Notes"
+    url = "/notes/"
+    weight = 1
+  
+  [[menu.main]]
+    name = "GitHub"
+    url = "https://github.com/mandloideep/aci"
+    weight = 2
