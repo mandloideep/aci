@@ -52,7 +52,7 @@ Used for automation and application integration.
 > [!IMPORTANT]
 > **Credentials**: Programmatic access typically requires an **Access Key ID** (username equivalent) and a **Secret Access Key** (password equivalent). These should never be shared or committed to code repositories.
 
-{{< tabs items=["AWS CLI", "AWS SDK"] >}}
+{{< tabs items='["AWS CLI", "AWS SDK"]' >}}
   {{< tab >}}
   **AWS Command Line Interface (CLI)**
   

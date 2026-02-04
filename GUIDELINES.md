@@ -134,6 +134,13 @@ Useful for showing code in different languages or variations.
   ```
   {{< /tab >}}
 {{< /tabs >}}
+
+> [!WARNING]
+> **Build Error**: If your tab names have **spaces** (e.g., "AWS CLI"), you generally must quote the entire list to prevent Hugo from splitting arguments.
+>
+> **Incorrect**: `items=["AWS CLI", "AWS SDK"]` (Causes "Cannot mix named and positional parameters")
+> **Correct**: `items='["AWS CLI", "AWS SDK"]'` (Wrap the whole list in single quotes)
+
 ```
 ### 7. Icons
 Hextra uses **Heroicons v1 (Outline)** by default. You can also add custom icons.
