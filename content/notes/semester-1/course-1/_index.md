@@ -8,7 +8,7 @@ This is the main course-level note. Use this page to maintain high-level summari
 
 {{< cards >}}
   {{< card link="week-1" title="Week 1" subtitle="Intro & foundations" icon="check-circle" >}}
-  {{< card link="#" title="Week 2" subtitle="Waiting for notes..." icon="clock" >}}
+  {{< card link="week-2" title="Week 2" subtitle="AI & ML Services" icon="check-circle" >}}
   {{< card link="#" title="Week 3" subtitle="Waiting for notes..." icon="clock" >}}
 {{< /cards >}}
 
@@ -45,3 +45,10 @@ This is the main course-level note. Use this page to maintain high-level summari
 
 ### 4. Security Credentials
 *   **Access Key ID & Secret Access Key**: The username/password pair used for **programmatic access** (CLI/SDK). Never share these!
+
+### 5. AI & Machine Learning
+*   **Foundation Models (FMs)**: Large-scale models trained on vast amounts of unlabeled data using self-supervised learning (the basis of Generative AI).
+*   **Generative AI Parameters**:
+    *   **Temperature**: Controls randomness (High = Creative, Low = Predictable).
+    *   **Top P**: Controls the pool of words considered for generation.
+*   **Amazon SageMaker**: A comprehensive service to build, train, and deploy ML models.
